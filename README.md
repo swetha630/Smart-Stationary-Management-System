@@ -8,7 +8,6 @@
 ![MongoDB](https://img.shields.io/badge/Database-MongoDB-47A248?logo=mongodb)
 ![MERN Stack](https://img.shields.io/badge/Stack-MERN-success)
 
-
 </p>
 
 <p align="center">
